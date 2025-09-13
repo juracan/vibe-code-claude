@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Builds
+dist/
+out-tsc/
+cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log

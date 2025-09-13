@@ -1,0 +1,16 @@
+# Build
+bin/
+obj/
+*.dll
+*.exe
+
+# User-specific
+*.user
+*.suo
+.vs/
+
+# Logs
+*.log
+
+# Secrets
+appsettings.Development.json

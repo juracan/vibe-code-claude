@@ -1,0 +1,14 @@
+// path: vibe-demo/ui/vibe-ui/src/app/components/vibe-form/vibe-form.component.scss
+mat-form-field {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+mat-dialog-content {
+  min-width: 350px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
